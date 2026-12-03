@@ -3,7 +3,7 @@
 %global debug_package %{nil}
 
 Name:    lazygit
-Version: 0.66.3
+Version: 0.67.0
 Release: 1%{?dist}
 Summary: [THIS COPR IS DEPRECATED] simple terminal UI for git commands
 
