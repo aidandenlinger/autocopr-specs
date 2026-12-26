@@ -2,7 +2,7 @@
 %global binary_name btm
 
 Name: bottom
-Version: 0.16.0
+Version: 0.16.1
 Release: 1%{?dist}
 Summary: [THIS COPR IS DEPRECATED] Yet another cross-platform graphical process/system monitor
 
